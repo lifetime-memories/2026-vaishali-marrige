@@ -1,0 +1,1608 @@
+{
+  "version": 1,
+  "images": {
+    "cdb3a7fdbd1e17b0faeb83fd39ebf978.jpg": {
+      "uploadedAt": "2026-12-16T16:01:32.000Z",
+      "width": 564,
+      "height": 823,
+      "size": 76699
+    },
+    "dji_mimo_20261124_103412_0264_1795499077049_photo.jpg": {
+      "uploadedAt": "2026-12-16T16:01:32.000Z",
+      "width": 3072,
+      "height": 3072,
+      "size": 6828032,
+      "capturedAt": "2026-11-24T10:34:11.000Z",
+      "camera": {
+        "make": "DJI",
+        "model": "PP-101"
+      }
+    },
+    "dji_mimo_20261124_104450_0277_1795946186606_photo.jpg": {
+      "uploadedAt": "2026-12-16T16:01:32.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 3682304,
+      "capturedAt": "2026-11-24T10:44:51.000Z",
+      "camera": {
+        "make": "DJI",
+        "model": "PP-101"
+      }
+    },
+    "dji_mimo_20261124_153930_0319_1795946185288_photo.jpg": {
+      "uploadedAt": "2026-12-16T16:01:32.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 3346432,
+      "capturedAt": "2026-11-24T15:39:30.000Z",
+      "camera": {
+        "make": "DJI",
+        "model": "PP-101"
+      }
+    },
+    "dji_mimo_20261124_154040_0320_1795946183963_photo.jpg": {
+      "uploadedAt": "2026-12-16T16:01:32.000Z",
+      "width": 3840,
+      "height": 2160,
+      "size": 4681728,
+      "capturedAt": "2026-11-24T15:40:40.000Z",
+      "camera": {
+        "make": "DJI",
+        "model": "PP-101"
+      }
+    },
+    "dji_mimo_20261124_195224_0326_1795946182830_photo.jpg": {
+      "uploadedAt": "2026-12-16T16:01:32.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 4923392,
+      "capturedAt": "2026-11-24T19:52:23.000Z",
+      "camera": {
+        "make": "DJI",
+        "model": "PP-101"
+      }
+    },
+    "dji_mimo_20261125_172532_0436_1795607897391_photo.jpg": {
+      "uploadedAt": "2026-12-16T16:01:33.000Z",
+      "width": 3072,
+      "height": 3072,
+      "size": 6492160,
+      "capturedAt": "2026-11-25T17:25:32.000Z",
+      "camera": {
+        "make": "DJI",
+        "model": "PP-101"
+      }
+    },
+    "dji_mimo_20261125_172534_0437_1795607896050_photo.jpg": {
+      "uploadedAt": "2026-12-16T16:01:33.000Z",
+      "width": 3072,
+      "height": 3072,
+      "size": 6381568,
+      "capturedAt": "2026-11-25T17:25:34.000Z",
+      "camera": {
+        "make": "DJI",
+        "model": "PP-101"
+      }
+    },
+    "dji_mimo_20261125_175828_0442_1795609810628_photo.jpg": {
+      "uploadedAt": "2026-12-16T16:01:33.000Z",
+      "width": 3072,
+      "height": 3072,
+      "size": 5570560,
+      "capturedAt": "2026-11-25T17:58:28.000Z",
+      "camera": {
+        "make": "DJI",
+        "model": "PP-101"
+      }
+    },
+    "dji_mimo_20261125_175830_0443_1795609809922_photo.jpg": {
+      "uploadedAt": "2026-12-16T16:01:33.000Z",
+      "width": 3072,
+      "height": 3072,
+      "size": 5615616,
+      "capturedAt": "2026-11-25T17:58:30.000Z",
+      "camera": {
+        "make": "DJI",
+        "model": "PP-101"
+      }
+    },
+    "dji_mimo_20261125_175834_0444_1795609808708_photo.jpg": {
+      "uploadedAt": "2026-12-16T16:01:33.000Z",
+      "width": 3072,
+      "height": 3072,
+      "size": 5361664,
+      "capturedAt": "2026-11-25T17:58:35.000Z",
+      "camera": {
+        "make": "DJI",
+        "model": "PP-101"
+      }
+    },
+    "IMG-20261124-WA0000.jpg": {
+      "uploadedAt": "2026-12-16T16:01:33.000Z",
+      "width": 1536,
+      "height": 1536,
+      "size": 228780
+    },
+    "IMG-20261124-WA0001.jpg": {
+      "uploadedAt": "2026-12-16T16:01:33.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 179815
+    },
+    "IMG-20261124-WA0002.jpg": {
+      "uploadedAt": "2026-12-16T16:01:33.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 166687
+    },
+    "IMG-20261124-WA0003.jpg": {
+      "uploadedAt": "2026-12-16T16:01:33.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 179204
+    },
+    "IMG-20261124-WA0004.jpg": {
+      "uploadedAt": "2026-12-16T16:01:33.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 144807
+    },
+    "IMG-20261124-WA0005.jpg": {
+      "uploadedAt": "2026-12-16T16:01:33.000Z",
+      "width": 1536,
+      "height": 1536,
+      "size": 275611
+    },
+    "IMG-20261124-WA0006.jpg": {
+      "uploadedAt": "2026-12-16T16:01:33.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 187723
+    },
+    "IMG-20261124-WA0007.jpg": {
+      "uploadedAt": "2026-12-16T16:01:33.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 199012
+    },
+    "IMG-20261124-WA0008.jpg": {
+      "uploadedAt": "2026-12-16T16:01:33.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 187754
+    },
+    "IMG-20261124-WA0009.jpg": {
+      "uploadedAt": "2026-12-16T16:01:33.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 189477
+    },
+    "IMG-20261124-WA0010.jpg": {
+      "uploadedAt": "2026-12-16T16:01:33.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 192610
+    },
+    "IMG-20261124-WA0011.jpg": {
+      "uploadedAt": "2026-12-16T16:01:33.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 93084
+    },
+    "IMG-20261124-WA0012.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 166844
+    },
+    "IMG-20261124-WA0013.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 161261
+    },
+    "IMG-20261124-WA0014.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 142057
+    },
+    "IMG-20261124-WA0015.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 162999
+    },
+    "IMG-20261124-WA0016.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 206007
+    },
+    "IMG-20261124-WA0017.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 165715
+    },
+    "IMG-20261124-WA0018.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 190056
+    },
+    "IMG-20261124-WA0019.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 1536,
+      "height": 1536,
+      "size": 311772
+    },
+    "IMG-20261124-WA0020.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 1536,
+      "height": 1536,
+      "size": 314521
+    },
+    "IMG-20261124-WA0021.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 91290
+    },
+    "IMG-20261124-WA0022.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 182977
+    },
+    "IMG-20261124-WA0023.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 151039
+    },
+    "IMG-20261124-WA0024.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 133022
+    },
+    "IMG-20261124-WA0025.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 132329
+    },
+    "IMG-20261124-WA0026.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 137030
+    },
+    "IMG-20261124-WA0027.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 135827
+    },
+    "IMG-20261124-WA0028.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 183143
+    },
+    "IMG-20261124-WA0029.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 142184
+    },
+    "IMG-20261124-WA0030.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 142046
+    },
+    "IMG-20261124-WA0031.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 161596
+    },
+    "IMG-20261124-WA0032.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 177011
+    },
+    "IMG-20261124-WA0033.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 187820
+    },
+    "IMG-20261124-WA0034.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 182709
+    },
+    "IMG-20261124-WA0035.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 226402
+    },
+    "IMG-20261124-WA0036.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 1536,
+      "height": 1536,
+      "size": 286719
+    },
+    "IMG-20261124-WA0037.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 1536,
+      "height": 1536,
+      "size": 283071
+    },
+    "IMG-20261124-WA0038.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 169017
+    },
+    "IMG-20261124-WA0039.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 1536,
+      "height": 1536,
+      "size": 256249
+    },
+    "IMG-20261124-WA0040.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 1536,
+      "height": 1536,
+      "size": 294681
+    },
+    "IMG-20261124-WA0041.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 1536,
+      "height": 1536,
+      "size": 280949
+    },
+    "IMG-20261124-WA0042.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 896,
+      "height": 1600,
+      "size": 199888
+    },
+    "IMG-20261124-WA0043.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 219721
+    },
+    "IMG-20261124-WA0044.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 220358
+    },
+    "IMG-20261124-WA0045.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 1536,
+      "height": 1536,
+      "size": 274977
+    },
+    "IMG-20261124-WA0046.jpg": {
+      "uploadedAt": "2026-12-16T16:01:34.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 170883
+    },
+    "IMG-20261124-WA0047.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 184476
+    },
+    "IMG-20261124-WA0048.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 194640
+    },
+    "IMG-20261124-WA0049.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 181338
+    },
+    "IMG-20261124-WA0050.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 188114
+    },
+    "IMG-20261124-WA0051.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 188571
+    },
+    "IMG-20261124-WA0052.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 171191
+    },
+    "IMG-20261124-WA0053.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 195150
+    },
+    "IMG-20261124-WA0054.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 196892
+    },
+    "IMG-20261124-WA0055.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 190375
+    },
+    "IMG-20261124-WA0056.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 124009
+    },
+    "IMG-20261124-WA0057.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 209097
+    },
+    "IMG-20261124-WA0058.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 1536,
+      "height": 1536,
+      "size": 291460
+    },
+    "IMG-20261124-WA0059.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 171255
+    },
+    "IMG-20261124-WA0060.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 170619
+    },
+    "IMG-20261124-WA0061.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 185275
+    },
+    "IMG-20261124-WA0062.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 196811
+    },
+    "IMG-20261124-WA0063.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 212597
+    },
+    "IMG-20261124-WA0064.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 210595
+    },
+    "IMG-20261124-WA0065.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 117236
+    },
+    "IMG-20261124-WA0066.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 1536,
+      "height": 1536,
+      "size": 342253
+    },
+    "IMG-20261124-WA0067.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 1536,
+      "height": 1536,
+      "size": 290306
+    },
+    "IMG-20261124-WA0068.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 204240
+    },
+    "IMG-20261124-WA0069.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 207019
+    },
+    "IMG-20261124-WA0070.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 199238
+    },
+    "IMG-20261124-WA0071.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 205648
+    },
+    "IMG-20261124-WA0072.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 864,
+      "height": 1536,
+      "size": 208551
+    },
+    "IMG-20261124-WA0073.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 163692
+    },
+    "IMG-20261124-WA0074.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 224971
+    },
+    "IMG-20261124-WA0077.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 30802
+    },
+    "IMG-20261124-WA0078.jpg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 2160,
+      "height": 3840,
+      "size": 849482
+    },
+    "IMG-20261124-WA0079.jpeg": {
+      "uploadedAt": "2026-12-16T16:01:35.000Z",
+      "width": 2160,
+      "height": 3840,
+      "size": 2412396,
+      "capturedAt": "2026-11-24T09:07:32.000Z",
+      "camera": {
+        "make": "realme\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "model": "RMX3944\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+      }
+    },
+    "IMG-20261124-WA0080.jpg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 899,
+      "height": 1599,
+      "size": 228469
+    },
+    "IMG-20261124-WA0081.jpeg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 2160,
+      "height": 3840,
+      "size": 2615089,
+      "capturedAt": "2026-11-24T09:21:30.000Z",
+      "camera": {
+        "make": "realme\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "model": "RMX3944\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+      }
+    },
+    "IMG-20261124-WA0082.jpg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 899,
+      "height": 1599,
+      "size": 239171
+    },
+    "IMG-20261124-WA0083.jpeg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 2160,
+      "height": 3840,
+      "size": 1694040,
+      "capturedAt": "2026-11-24T09:24:29.000Z",
+      "camera": {
+        "make": "realme\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "model": "RMX3944\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+      }
+    },
+    "IMG-20261124-WA0084.jpg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 899,
+      "height": 1599,
+      "size": 163584
+    },
+    "IMG-20261124-WA0085.jpeg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 2160,
+      "height": 3840,
+      "size": 1810048,
+      "capturedAt": "2026-11-24T09:24:44.000Z",
+      "camera": {
+        "make": "realme\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "model": "RMX3944\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+      }
+    },
+    "IMG-20261124-WA0086.jpg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 899,
+      "height": 1599,
+      "size": 166332
+    },
+    "IMG-20261124-WA0087.jpg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 75429
+    },
+    "IMG-20261124-WA0088.jpg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 2160,
+      "height": 3840,
+      "size": 1567060
+    },
+    "IMG-20261124-WA0091.jpg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 1141,
+      "height": 1600,
+      "size": 291593
+    },
+    "IMG-20261124-WA0092.jpg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 1141,
+      "height": 1600,
+      "size": 311387
+    },
+    "IMG-20261124-WA0096.jpg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 900,
+      "height": 1600,
+      "size": 253836
+    },
+    "IMG-20261124-WA0097.jpg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 900,
+      "height": 1600,
+      "size": 256523
+    },
+    "IMG-20261124-WA0098.jpeg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 2160,
+      "height": 3840,
+      "size": 1416218,
+      "capturedAt": "2026-11-24T17:05:24.000Z",
+      "camera": {
+        "make": "realme\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "model": "RMX3944\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+      }
+    },
+    "IMG-20261124-WA0099.jpg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 899,
+      "height": 1599,
+      "size": 128382
+    },
+    "IMG-20261124-WA0105.jpg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 1199,
+      "height": 1312,
+      "size": 287459
+    },
+    "IMG-20261125-WA0000.jpg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 896,
+      "height": 1600,
+      "size": 191803
+    },
+    "IMG-20261125-WA0003.jpg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 139458
+    },
+    "IMG-20261125-WA0004.jpg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 1280,
+      "height": 1280,
+      "size": 207644
+    },
+    "IMG-20261125-WA0005.jpg": {
+      "uploadedAt": "2026-12-16T16:01:36.000Z",
+      "width": 1280,
+      "height": 1280,
+      "size": 209141
+    },
+    "IMG-20261125-WA0006.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 3072,
+      "height": 3072,
+      "size": 852284
+    },
+    "IMG-20261125-WA0007.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 3072,
+      "height": 3072,
+      "size": 870855
+    },
+    "IMG-20261125-WA0008.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 1280,
+      "height": 1280,
+      "size": 184931
+    },
+    "IMG-20261125-WA0009.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 1280,
+      "height": 1280,
+      "size": 187737
+    },
+    "IMG-20261125-WA0010.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 1280,
+      "height": 1280,
+      "size": 192947
+    },
+    "IMG-20261125-WA0011.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 3072,
+      "height": 3072,
+      "size": 709901
+    },
+    "IMG-20261125-WA0012.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 3072,
+      "height": 3072,
+      "size": 691886
+    },
+    "IMG-20261125-WA0013.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 3072,
+      "height": 3072,
+      "size": 721208
+    },
+    "IMG-20261126-WA0003.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 101857
+    },
+    "IMG-20261126-WA0004.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 107759
+    },
+    "IMG-20261126-WA0005.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 113404
+    },
+    "IMG-20261126-WA0006.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 102497
+    },
+    "IMG-20261126-WA0007.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 101590
+    },
+    "IMG-20261126-WA0008.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 117214
+    },
+    "IMG-20261126-WA0009.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 109519
+    },
+    "IMG-20261126-WA0010.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 109351
+    },
+    "IMG-20261126-WA0011.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 106321
+    },
+    "IMG-20261126-WA0012.jpg": {
+      "uploadedAt": "2026-12-16T16:01:37.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 100235
+    },
+    "IMG-20261126-WA0013.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 370564
+    },
+    "IMG-20261126-WA0014.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 110949
+    },
+    "IMG-20261126-WA0015.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 468410
+    },
+    "IMG-20261126-WA0016.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 468805
+    },
+    "IMG-20261126-WA0017.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 108454
+    },
+    "IMG-20261126-WA0018.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 100466
+    },
+    "IMG-20261126-WA0019.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 107871
+    },
+    "IMG-20261126-WA0020.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 107803
+    },
+    "IMG-20261126-WA0021.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 110268
+    },
+    "IMG-20261126-WA0022.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 97549
+    },
+    "IMG-20261126-WA0023.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 113427
+    },
+    "IMG-20261126-WA0024.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 457494
+    },
+    "IMG-20261126-WA0025.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 475850
+    },
+    "IMG-20261126-WA0026.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 106649
+    },
+    "IMG-20261126-WA0027.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 97697
+    },
+    "IMG-20261126-WA0028.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 465829
+    },
+    "IMG-20261126-WA0029.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 458065
+    },
+    "IMG-20261126-WA0030.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 389309
+    },
+    "IMG-20261126-WA0031.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 392110
+    },
+    "IMG-20261126-WA0032.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 357236
+    },
+    "IMG-20261126-WA0033.jpg": {
+      "uploadedAt": "2026-12-16T16:01:38.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 449672
+    },
+    "IMG-20261126-WA0034.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 355390
+    },
+    "IMG-20261126-WA0035.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 465488
+    },
+    "IMG-20261126-WA0036.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 356948
+    },
+    "IMG-20261126-WA0037.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 452140
+    },
+    "IMG-20261126-WA0038.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 393009
+    },
+    "IMG-20261126-WA0039.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 355668
+    },
+    "IMG-20261126-WA0040.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 370136
+    },
+    "IMG-20261126-WA0041.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 369480
+    },
+    "IMG-20261126-WA0042.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 494431
+    },
+    "IMG-20261126-WA0043.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 96850
+    },
+    "IMG-20261126-WA0044.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 109703
+    },
+    "IMG-20261126-WA0045.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 124161
+    },
+    "IMG-20261126-WA0046.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 126163
+    },
+    "IMG-20261126-WA0047.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 119464
+    },
+    "IMG-20261126-WA0048.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 109997
+    },
+    "IMG-20261126-WA0049.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 100386
+    },
+    "IMG-20261126-WA0050.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 115610
+    },
+    "IMG-20261126-WA0051.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 347403
+    },
+    "IMG-20261126-WA0052.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 107193
+    },
+    "IMG-20261126-WA0053.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 470952
+    },
+    "IMG-20261126-WA0054.jpg": {
+      "uploadedAt": "2026-12-16T16:01:39.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 460226
+    },
+    "IMG-20261126-WA0055.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 418177
+    },
+    "IMG-20261126-WA0056.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 115399
+    },
+    "IMG-20261126-WA0057.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 362495
+    },
+    "IMG-20261126-WA0058.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 1280,
+      "height": 1280,
+      "size": 195005
+    },
+    "IMG-20261126-WA0059.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 1280,
+      "height": 1280,
+      "size": 220197
+    },
+    "IMG-20261126-WA0060.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 1280,
+      "height": 720,
+      "size": 126664
+    },
+    "IMG-20261126-WA0061.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 452585
+    },
+    "IMG-20261126-WA0062.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 1280,
+      "height": 720,
+      "size": 132318
+    },
+    "IMG-20261126-WA0063.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 106742
+    },
+    "IMG-20261126-WA0064.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 123072
+    },
+    "IMG-20261126-WA0065.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 122506
+    },
+    "IMG-20261126-WA0066.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 443256
+    },
+    "IMG-20261126-WA0067.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 106216
+    },
+    "IMG-20261126-WA0068.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 415254
+    },
+    "IMG-20261126-WA0069.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 111696
+    },
+    "IMG-20261126-WA0070.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 1280,
+      "height": 1280,
+      "size": 191177
+    },
+    "IMG-20261126-WA0071.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 108655
+    },
+    "IMG-20261126-WA0072.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 495022
+    },
+    "IMG-20261126-WA0073.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 117990
+    },
+    "IMG-20261126-WA0074.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 106599
+    },
+    "IMG-20261126-WA0075.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 107868
+    },
+    "IMG-20261126-WA0076.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 509053
+    },
+    "IMG-20261126-WA0077.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 403561
+    },
+    "IMG-20261126-WA0078.jpg": {
+      "uploadedAt": "2026-12-16T16:01:40.000Z",
+      "width": 3840,
+      "height": 2160,
+      "size": 612187
+    },
+    "IMG-20261126-WA0079.jpg": {
+      "uploadedAt": "2026-12-16T16:01:41.000Z",
+      "width": 3072,
+      "height": 3072,
+      "size": 689613
+    },
+    "IMG-20261126-WA0080.jpg": {
+      "uploadedAt": "2026-12-16T16:01:41.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 395506
+    },
+    "IMG-20261126-WA0081.jpg": {
+      "uploadedAt": "2026-12-16T16:01:41.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 464659
+    },
+    "IMG-20261126-WA0082.jpg": {
+      "uploadedAt": "2026-12-16T16:01:41.000Z",
+      "width": 3072,
+      "height": 3072,
+      "size": 960649
+    },
+    "IMG-20261126-WA0083.jpg": {
+      "uploadedAt": "2026-12-16T16:01:41.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 392137
+    },
+    "IMG-20261126-WA0084.jpg": {
+      "uploadedAt": "2026-12-16T16:01:41.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 460647
+    },
+    "IMG-20261126-WA0085.jpg": {
+      "uploadedAt": "2026-12-16T16:01:41.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 461064
+    },
+    "IMG-20261126-WA0086.jpg": {
+      "uploadedAt": "2026-12-16T16:01:41.000Z",
+      "width": 3840,
+      "height": 2160,
+      "size": 651104
+    },
+    "IMG-20261126-WA0087.jpg": {
+      "uploadedAt": "2026-12-16T16:01:41.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 512621
+    },
+    "IMG-20261126-WA0088.jpg": {
+      "uploadedAt": "2026-12-16T16:01:41.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 457931
+    },
+    "IMG-20261126-WA0089.jpg": {
+      "uploadedAt": "2026-12-16T16:01:41.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 482175
+    },
+    "IMG-20261126-WA0090.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 3072,
+      "height": 3072,
+      "size": 700010
+    },
+    "IMG-20261126-WA0091.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 131523
+    },
+    "IMG-20261126-WA0092.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 133063
+    },
+    "IMG-20261126-WA0093.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 139273
+    },
+    "IMG-20261126-WA0094.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 152835
+    },
+    "IMG-20261126-WA0095.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 133498
+    },
+    "IMG-20261126-WA0096.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 144121
+    },
+    "IMG-20261126-WA0097.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 135729
+    },
+    "IMG-20261126-WA0098.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 1280,
+      "height": 720,
+      "size": 147216
+    },
+    "IMG-20261126-WA0099.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 134573
+    },
+    "IMG-20261126-WA0100.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 477315
+    },
+    "IMG-20261126-WA0101.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 486039
+    },
+    "IMG-20261126-WA0102.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 522335
+    },
+    "IMG-20261126-WA0103.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 121193
+    },
+    "IMG-20261126-WA0104.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 150633
+    },
+    "IMG-20261126-WA0105.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 120190
+    },
+    "IMG-20261126-WA0106.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 115119
+    },
+    "IMG-20261126-WA0107.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 1280,
+      "height": 720,
+      "size": 143394
+    },
+    "IMG-20261126-WA0108.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 1280,
+      "height": 720,
+      "size": 146796
+    },
+    "IMG-20261126-WA0109.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 524417
+    },
+    "IMG-20261126-WA0110.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 527446
+    },
+    "IMG-20261126-WA0111.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 720,
+      "height": 1280,
+      "size": 109976
+    },
+    "IMG-20261126-WA0112.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 1280,
+      "height": 720,
+      "size": 148761
+    },
+    "IMG-20261126-WA0113.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 538072
+    },
+    "IMG-20261126-WA0114.jpg": {
+      "uploadedAt": "2026-12-16T16:01:42.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 460551
+    },
+    "IMG-20261126-WA0115.jpg": {
+      "uploadedAt": "2026-12-16T16:01:43.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 439599
+    },
+    "IMG-20261126-WA0116.jpg": {
+      "uploadedAt": "2026-12-16T16:01:43.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 434268
+    },
+    "IMG-20261126-WA0117.jpg": {
+      "uploadedAt": "2026-12-16T16:01:43.000Z",
+      "width": 3840,
+      "height": 2160,
+      "size": 712020
+    },
+    "IMG-20261126-WA0118.jpg": {
+      "uploadedAt": "2026-12-16T16:01:43.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 395075
+    },
+    "IMG-20261126-WA0119.jpg": {
+      "uploadedAt": "2026-12-16T16:01:43.000Z",
+      "width": 3840,
+      "height": 2160,
+      "size": 712577
+    },
+    "IMG-20261126-WA0120.jpg": {
+      "uploadedAt": "2026-12-16T16:01:43.000Z",
+      "width": 3840,
+      "height": 2160,
+      "size": 718477
+    },
+    "IMG-20261126-WA0121.jpg": {
+      "uploadedAt": "2026-12-16T16:01:43.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 552186
+    },
+    "IMG-20261126-WA0122.jpg": {
+      "uploadedAt": "2026-12-16T16:01:43.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 510666
+    },
+    "IMG-20261126-WA0123.jpg": {
+      "uploadedAt": "2026-12-16T16:01:43.000Z",
+      "width": 3840,
+      "height": 2160,
+      "size": 698089
+    },
+    "IMG-20261126-WA0124.jpg": {
+      "uploadedAt": "2026-12-16T16:01:43.000Z",
+      "width": 1728,
+      "height": 3072,
+      "size": 587875
+    },
+    "IMG-20261126-WA0132.jpg": {
+      "uploadedAt": "2026-12-16T16:01:43.000Z",
+      "width": 1280,
+      "height": 720,
+      "size": 122883
+    },
+    "IMG-20261126-WA0133.jpg": {
+      "uploadedAt": "2026-12-16T16:01:43.000Z",
+      "width": 1280,
+      "height": 720,
+      "size": 124755
+    },
+    "IMG-20261126-WA0134.jpg": {
+      "uploadedAt": "2026-12-16T16:01:43.000Z",
+      "width": 1280,
+      "height": 720,
+      "size": 123854
+    },
+    "IMG-20261126-WA0135.jpg": {
+      "uploadedAt": "2026-12-16T16:01:43.000Z",
+      "width": 1280,
+      "height": 720,
+      "size": 121740
+    },
+    "IMG-20261126-WA0136.jpg": {
+      "uploadedAt": "2026-12-16T16:01:44.000Z",
+      "width": 1280,
+      "height": 720,
+      "size": 116867
+    },
+    "IMG-20261126-WA0137.jpg": {
+      "uploadedAt": "2026-12-16T16:01:44.000Z",
+      "width": 3840,
+      "height": 2160,
+      "size": 648374
+    },
+    "IMG-20261126-WA0138.jpg": {
+      "uploadedAt": "2026-12-16T16:01:44.000Z",
+      "width": 3840,
+      "height": 2160,
+      "size": 649390
+    },
+    "IMG-20261126-WA0139.jpg": {
+      "uploadedAt": "2026-12-16T16:01:44.000Z",
+      "width": 3840,
+      "height": 2160,
+      "size": 646628
+    },
+    "IMG-20261126-WA0140.jpg": {
+      "uploadedAt": "2026-12-16T16:01:44.000Z",
+      "width": 3840,
+      "height": 2160,
+      "size": 632894
+    },
+    "IMG-20261126-WA0141.jpg": {
+      "uploadedAt": "2026-12-16T16:01:44.000Z",
+      "width": 3840,
+      "height": 2160,
+      "size": 599312
+    },
+    "IMG20261125181234.jpg": {
+      "uploadedAt": "2026-12-16T16:01:44.000Z",
+      "width": 2304,
+      "height": 4080,
+      "size": 2580781,
+      "capturedAt": "2026-11-25T18:12:34.000Z",
+      "camera": {
+        "make": "realme\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+        "model": "realme NARZO 80x 5G\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+      }
+    },
+    "IMG_20261124_112250.jpg": {
+      "uploadedAt": "2026-12-16T16:01:44.000Z",
+      "width": 1219,
+      "height": 1709,
+      "size": 807305
+    },
+    "IMG_20261124_112314.jpg": {
+      "uploadedAt": "2026-12-16T16:01:44.000Z",
+      "width": 1170,
+      "height": 1640,
+      "size": 981281,
+      "capturedAt": "2026-11-24T10:34:19.000Z",
+      "camera": {
+        "make": "DJI",
+        "model": "PP-101"
+      }
+    },
+    "IMG_cf5a9bb6-72da-409e-8b81-13c128683aeb.jpg": {
+      "uploadedAt": "2026-12-16T16:01:44.000Z",
+      "width": 458,
+      "height": 669,
+      "size": 36859
+    }
+  }
+}
